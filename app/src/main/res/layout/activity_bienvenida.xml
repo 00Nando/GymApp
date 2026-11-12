@@ -8,17 +8,20 @@
     tools:context=".BienvenidaActivity">
 
     <!-- Imagen de fondo del deportista -->
+
+    <!-- Logo superior -->
+
     <ImageView
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
+        android:layout_width="387dp"
+        android:layout_height="634dp"
         android:scaleType="centerCrop"
         android:src="@drawable/img"
         app:layout_constraintBottom_toTopOf="@id/bottomContainer"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.296" />
 
-    <!-- Logo superior -->
     <LinearLayout
         android:id="@+id/headerLayout"
         android:layout_width="match_parent"
@@ -55,30 +58,40 @@
         app:layout_constraintStart_toStartOf="parent">
 
         <!-- Botón Crear Cuenta -->
+
+        <!-- Botón Ya tengo cuenta -->
+
         <Button
             android:id="@+id/btnCreateAccount"
-            android:layout_width="match_parent"
+            android:layout_width="365dp"
             android:layout_height="50dp"
-            android:layout_marginTop="24dp"
             android:background="@drawable/bg_button_lime"
             android:text="CREAR CUENTA      →"
             android:textColor="@color/black_bg"
             android:textSize="14sp"
             android:textStyle="bold" />
 
-        <!-- Botón Ya tengo cuenta -->
         <Button
             android:id="@+id/btnLogin"
-            android:layout_width="match_parent"
-            android:layout_height="50dp"
+            android:layout_width="366dp"
+            android:layout_height="54dp"
             android:layout_marginTop="12dp"
-            android:background="@drawable/bg_button_google"
+            android:backgroundTint="@null"
             android:text="YA TENGO CUENTA"
             android:textColor="@color/white"
             android:textSize="14sp"
             android:textStyle="bold" />
 
         <!-- Términos y condiciones -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rutinas inteligentes, progreso real y toda tu evolución en un solo lugar."
+            android:textColor="@color/light_gray_hint"
+            android:textSize="13sp"
+            tools:ignore="HardcodedText" />
+
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -98,26 +111,28 @@
         android:textColor="@color/green_accent"
         android:textSize="11sp"
         android:textStyle="bold"
-        tools:layout_editor_absoluteX="3dp"
-        tools:layout_editor_absoluteY="97dp" />
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.112"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.121"
+        tools:ignore="HardcodedText" />
 
     <TextView
+        android:id="@+id/textView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="ENTRENA.\nAVANZA.\nREPITE."
         android:textColor="@color/white"
         android:textSize="32sp"
         android:textStyle="bold"
-        tools:layout_editor_absoluteX="20dp"
-        tools:layout_editor_absoluteY="152dp" />
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Rutinas inteligentes, progreso real y toda tu evolución en un solo lugar."
-        android:textColor="@color/light_gray_hint"
-        android:textSize="13sp"
-        tools:layout_editor_absoluteX="0dp"
-        tools:layout_editor_absoluteY="472dp" />
+        app:layout_constraintBottom_toBottomOf="@+id/bottomContainer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.138"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.308"
+        tools:ignore="HardcodedText" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

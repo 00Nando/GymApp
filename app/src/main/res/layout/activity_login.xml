@@ -9,136 +9,152 @@
     android:padding="24dp"
     tools:context=".LoginActivity">
 
-    <?xml version="1.0" encoding="utf-8"?>
+
     <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:background="@color/black_bg"
-        tools:context=".LoginActivity">
+        tools:context=".LoginActivity"
+        tools:layout_editor_absoluteX="-36dp"
+        tools:layout_editor_absoluteY="24dp">
 
         <!-- Imagen de fondo del deportista -->
         <ImageView
-            android:layout_width="383dp"
-            android:layout_height="611dp"
+            android:id="@+id/imageView"
+            android:layout_width="374dp"
+            android:layout_height="718dp"
             android:scaleType="centerCrop"
             android:src="@drawable/img"
-            tools:layout_editor_absoluteX="-23dp"
-            tools:layout_editor_absoluteY="-23dp"
-            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <Button
+            android:id="@+id/btnCreateAccount"
+            android:layout_width="292dp"
+            android:layout_height="62dp"
+            android:layout_marginStart="44dp"
+            android:background="@drawable/bg_button_lime"
+            android:text="CREAR CUENTA      →"
+            android:textColor="@color/black_bg"
+            android:textSize="14sp"
+            android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintEnd_toEndOf="parent"/>
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.713" />
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="330dp"
+            android:layout_height="49dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="••••••••••"
+            android:inputType="textPassword"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/light_gray_hint"
+            tools:layout_editor_absoluteX="16dp"
+            tools:layout_editor_absoluteY="485dp" />
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="329dp"
+            android:layout_height="59dp"
+            android:layout_marginEnd="24dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="juan@gymhub.com"
+            android:inputType="textEmailAddress"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/light_gray_hint"
+            app:layout_constraintEnd_toEndOf="@+id/imageView"
+            tools:layout_editor_absoluteY="392dp" />
+
+        <TextView
+            android:id="@+id/lblPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CONTRASEÑA"
+            android:textColor="@color/light_gray_hint"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.07"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.551" />
+
+        <TextView
+            android:id="@+id/lblEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CORREO"
+            android:textColor="@color/light_gray_hint"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.064"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.424" />
+
+        <TextView
+            android:id="@+id/tvCreateAccount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CREA TU\nCUENTA."
+            android:textColor="@color/white"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.098"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.275" />
+
+        <TextView
+            android:id="@+id/tvProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tu progreso empieza hoy."
+            android:textColor="@color/light_gray_hint"
+            android:textSize="14sp"
+            tools:layout_editor_absoluteX="101dp"
+            tools:layout_editor_absoluteY="640dp" />
+
+        <TextView
+            android:id="@+id/tvTrainPurpose"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ENTRENA CON PROPÓSITO"
+            android:textColor="@color/green_accent"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.138"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.181" />
 
         <!-- (Aquí continúan tus TextViews, Inputs y Botones actuales...) -->
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
     <!-- Subtítulo Verde -->
-    <TextView
-        android:id="@+id/tvTrainPurpose"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="ENTRENA CON PROPÓSITO"
-        android:textColor="@color/green_accent"
-        android:textSize="12sp"
-        android:textStyle="bold"
-        android:layout_marginTop="40dp"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent" />
 
     <!-- Título Principal -->
-    <TextView
-        android:id="@+id/tvCreateAccount"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="CREA TU\nCUENTA."
-        android:textColor="@color/white"
-        android:textSize="36sp"
-        android:textStyle="bold"
-        android:layout_marginTop="8dp"
-        app:layout_constraintTop_toBottomOf="@id/tvTrainPurpose"
-        app:layout_constraintStart_toStartOf="parent" />
-
-    <TextView
-        android:id="@+id/tvProgress"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Tu progreso empieza hoy."
-        android:textColor="@color/light_gray_hint"
-        android:textSize="14sp"
-        android:layout_marginTop="6dp"
-        app:layout_constraintTop_toBottomOf="@id/tvCreateAccount"
-        app:layout_constraintStart_toStartOf="parent" />
 
     <!-- Input Correo -->
-    <TextView
-        android:id="@+id/lblEmail"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="CORREO"
-        android:textColor="@color/light_gray_hint"
-        android:textSize="10sp"
-        android:textStyle="bold"
-        android:layout_marginTop="32dp"
-        app:layout_constraintTop_toBottomOf="@id/tvProgress"
-        app:layout_constraintStart_toStartOf="parent" />
-
-    <EditText
-        android:id="@+id/etEmail"
-        android:layout_width="match_parent"
-        android:layout_height="55dp"
-        android:background="@drawable/bg_input_field"
-        android:hint="juan@gymhub.com"
-        android:textColor="@color/white"
-        android:textColorHint="@color/light_gray_hint"
-        android:paddingHorizontal="16dp"
-        android:inputType="textEmailAddress"
-        android:layout_marginTop="6dp"
-        app:layout_constraintTop_toBottomOf="@id/lblEmail"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
 
     <!-- Input Contraseña -->
-    <TextView
-        android:id="@+id/lblPassword"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="CONTRASEÑA"
-        android:textColor="@color/light_gray_hint"
-        android:textSize="10sp"
-        android:textStyle="bold"
-        android:layout_marginTop="16dp"
-        app:layout_constraintTop_toBottomOf="@id/etEmail"
-        app:layout_constraintStart_toStartOf="parent" />
-
-    <EditText
-        android:id="@+id/etPassword"
-        android:layout_width="match_parent"
-        android:layout_height="55dp"
-        android:background="@drawable/bg_input_field"
-        android:hint="••••••••••"
-        android:textColor="@color/white"
-        android:textColorHint="@color/light_gray_hint"
-        android:paddingHorizontal="16dp"
-        android:inputType="textPassword"
-        android:layout_marginTop="6dp"
-        app:layout_constraintTop_toBottomOf="@id/lblPassword"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
 
     <!-- Botón Crear Cuenta -->
-    <Button
-        android:id="@+id/btnCreateAccount"
-        android:layout_width="match_parent"
-        android:layout_height="55dp"
-        android:background="@drawable/bg_button_lime"
-        android:text="CREAR CUENTA      →"
-        android:textColor="@color/black_bg"
-        android:textStyle="bold"
-        android:textSize="14sp"
-        android:layout_marginTop="28dp"
-        app:layout_constraintTop_toBottomOf="@id/etPassword"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
