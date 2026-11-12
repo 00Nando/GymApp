@@ -1,3 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">GymApp</string>
+
+    <!-- Nombres de la marca -->
+    <string name="logo_initials">GH</string>
+    <string name="brand_gym">GYM</string>
+    <string name="brand_hub">HUB</string>
+    <string name="content_desc_icon">Icono</string>
+
+    <!-- Pantalla Login -->
+    <string name="label_email">CORREO ELECTRÓNICO</string>
+    <string name="label_password">CONTRASEÑA</string>
+    <string name="or_continue">O CONTINÚA CON</string>
+
+    <!-- Pantalla Inicio -->
+    <string name="home_date">HOY</string>
+    <string name="tab_today">Hoy</string>
+    <string name="tab_exercises">Mis Rutinas</string>
+    <string name="section_workout">Rutina del día</string>
+    <string name="workout_counter">1/4 Completado</string>
+    <string name="workout_number">RUTINA 01</string>
+    <string name="workout_meta">45 MIN • HIPERTROFIA</string>
+    <string name="workout_title">Pecho y\nTríceps</string>
+    <string name="section_progress">TU PROGRESO</string>
+    <string name="progress_badge">En racha</string>
+    <string name="progress_count">4 días seguidos</string>
 </resources>

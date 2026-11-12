@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <string name="app_name">GymHub</string>
+        <string name="logo_initials">GH</string>
+        <string name="brand_gym">GYM</string>
+        <string name="brand_hub">HUB</string>
+        <string name="login_kicker">ENTRENA CON PROPÓSITO</string>
+        <string name="login_title">BIENVENIDO\nDE NUEVO.</string>
+        <string name="login_subtitle">Continúa donde lo dejaste.</string>
+        <string name="label_email">CORREO</string>
+        <string name="hint_email">juan@gymhub.com</string>
+        <string name="label_password">CONTRASEÑA</string>
+        <string name="btn_login">INICIAR SESIÓN</string>
+        <string name="or_continue">O CONTINÚA CON</string>
+        <string name="btn_google">CONTINUAR CON GOOGLE</string>
+
+        <string name="home_date">MARTES, 14 DE MAY</string>
+        <string name="home_greeting">Hola, Juan.</string>
+        <string name="tab_today">Hoy</string>
+        <string name="tab_exercises">Ejercicios</string>
+        <string name="section_workout">Tu entrenamiento</string>
+        <string name="workout_counter">01 / 04</string>
+        <string name="workout_number">01</string>
+        <string name="workout_meta">FUERZA · 52 MIN</string>
+        <string name="workout_title">Pecho &amp;\nTríceps</string>
+        <string name="tag_bench">BENCH PRESS</string>
+        <string name="tag_incline">PRESS INCLINADO</string>
+        <string name="tag_more">+ 3 MÁS</string>
+
+        <string name="section_progress">PROGRESO SEMANAL</string>
+        <string name="progress_badge">+12%</string>
+        <string name="progress_count">4 de 5</string>
+
+        <string name="nav_home">INICIO</string>
+        <string name="nav_routine">RUTINA</string>
+        <string name="nav_exercises">EJERCICIOS</string>
+        <string name="nav_profile">PERFIL</string>
+        <string name="content_desc_icon">Icono de interfaz</string>
+</resources>
