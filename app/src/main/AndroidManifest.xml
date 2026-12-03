@@ -13,7 +13,7 @@
         android:theme="@style/Theme.GymApp">
 
         <activity
-            android:name=".BienvenidaActivity"
+            android:name=".controller.BienvenidaActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -22,7 +22,7 @@
         </activity>
 
         <activity
-            android:name=".LoginActivity"
+            android:name=".controller.LoginActivity"
             android:exported="false" />
 
     </application>

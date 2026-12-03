@@ -7,7 +7,7 @@
     android:layout_height="match_parent"
     android:background="@color/black_bg"
     android:padding="24dp"
-    tools:context=".LoginActivity">
+    tools:context=".controller.LoginActivity">
 
 
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -15,7 +15,7 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:background="@color/black_bg"
-        tools:context=".LoginActivity"
+        tools:context=".controller.LoginActivity"
         tools:layout_editor_absoluteX="-36dp"
         tools:layout_editor_absoluteY="24dp">
 
