@@ -7,4 +7,22 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores de GymApp -->
+    <color name="bg_cream">#F6F5F0</color>
+    <color name="bg_dark">#111211</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="lime_accent">#C6F432</color>
+    <color name="lime_border">#9ED410</color>
+    <color name="text_primary">#111211</color>
+    <color name="text_muted">#7A7A75</color>
+    <color name="divider_light">#EAE8E1</color>
+    <color name="danger_red">#E5484D</color>
+    <color name="danger_bg_soft">#FFF2F2</color>
+
+    <!-- Colores del perfil -->
+    <color name="bg_light_card">#F7F5EF</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="divider_soft">#E6E2D8</color>
+    <color name="text_on_dark">#FFFFFF</color>
 </resources>
