@@ -12,6 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.GymApp">
 
+        <!-- Pantalla de bienvenida (arranque principal) -->
         <activity
             android:name=".controller.BienvenidaActivity"
             android:exported="true">
@@ -21,8 +22,14 @@
             </intent-filter>
         </activity>
 
+        <!-- Pantalla de login / registro -->
         <activity
             android:name=".controller.LoginActivity"
+            android:exported="false" />
+
+        <!-- Pantalla principal tipo dashboard (ajusta a .controller.InicioActivity si la pones ahí) -->
+        <activity
+            android:name=".InicioActivity"
             android:exported="false" />
 
     </application>
