@@ -8,11 +8,11 @@ import android.widget.TextView
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
 import com.example.gymapp.R
-import com.example.gymapp.model.Ejercicio
+import com.example.gymapp.model.EjercicioItem
 
 class EjercicioAdapter(
-    private val ejercicios: MutableList<Ejercicio>,
-    private val onToggleCompletado: (Int, Ejercicio) -> Unit
+    private val ejercicios: MutableList<EjercicioItem>,
+    private val onToggleCompletado: (Int, EjercicioItem) -> Unit
 ) : RecyclerView.Adapter<EjercicioAdapter.EjercicioViewHolder>() {
 
     inner class EjercicioViewHolder(view: View) : RecyclerView.ViewHolder(view) {

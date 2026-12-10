@@ -12,6 +12,10 @@ import com.google.android.material.bottomnavigation.BottomNavigationView
 
 class MainActivity : AppCompatActivity() {
 
+    companion object {
+        const val EXTRA_TAB = "TAB_INICIAL"
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -25,14 +29,14 @@ class MainActivity : AppCompatActivity() {
 
         val bottomNav = findViewById<BottomNavigationView>(R.id.bottomNavigationView)
 
-        if (savedInstanceState == null) {
-            cargarFragment(PerfilFragment())
-            bottomNav.selectedItemId = R.id.nav_perfil
-        }
-
+        // Registrar el listener ANTES de seleccionar la pestaña inicial
         bottomNav.setOnItemSelectedListener { item ->
             when (item.itemId) {
-                R.id.nav_rutina -> {
+                R.id.nav_inicio -> {
+                    finish() // Regresa al HomeActivity
+                    false
+                }
+                R.id.nav_rutina, R.id.nav_ejercicios -> {
                     cargarFragment(RutinaFragment())
                     true
                 }
@@ -40,12 +44,12 @@ class MainActivity : AppCompatActivity() {
                     cargarFragment(PerfilFragment())
                     true
                 }
-                R.id.nav_inicio, R.id.nav_ejercicios -> {
-                    cargarFragment(RutinaFragment())
-                    true
-                }
                 else -> false
             }
+        }
+
+        if (savedInstanceState == null) {
+            bottomNav.selectedItemId = intent.getIntExtra(EXTRA_TAB, R.id.nav_perfil)
         }
     }
 

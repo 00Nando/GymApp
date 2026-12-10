@@ -12,25 +12,13 @@ class BienvenidaActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_bienvenida)
 
-        val btnCreateAccount = findViewById<Button>(R.id.btnCreateAccount)
-        val btnLogin = findViewById<Button>(R.id.btnLogin)
-
-        // Navega a la pantalla de registro / login (usa una clase Activity válida, nunca un .xml)
-        btnCreateAccount.setOnClickListener {
-            val intent = Intent(this, LoginActivity::class.java)
-            startActivity(intent)
+        // Ambos botones llevan a LoginActivity: ahí se decide si se
+        // crea la cuenta (correo nuevo) o se inicia sesión (correo existente).
+        findViewById<Button>(R.id.btnCreateAccount).setOnClickListener {
+            startActivity(Intent(this, LoginActivity::class.java))
         }
-
-        // Navega a la pantalla de inicio de sesión
-        btnLogin.setOnClickListener {
-            val intent = Intent(this, LoginActivity::class.java)
-            startActivity(intent)
-
-            btnCreateAccount.setOnClickListener {
-                android.widget.Toast.makeText(this, "Entrando a LoginActivity...", android.widget.Toast.LENGTH_SHORT).show()
-                val intent = Intent(this, LoginActivity::class.java)
-                startActivity(intent)
-            }
+        findViewById<Button>(R.id.btnLogin).setOnClickListener {
+            startActivity(Intent(this, LoginActivity::class.java))
         }
     }
 }

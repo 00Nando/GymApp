@@ -463,6 +463,7 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:background="#141414"
+        app:menu="@menu/bottom_nav_menu"
         app:itemIconTint="#C8F135"
         app:itemTextColor="#C8F135"
         app:layout_constraintBottom_toBottomOf="parent"

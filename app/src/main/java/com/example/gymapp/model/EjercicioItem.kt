@@ -1,6 +1,6 @@
 package com.example.gymapp.model
 
-data class Ejercicio(
+data class EjercicioItem(
     val numero: String,
     val series: Int,
     val nombre: String,

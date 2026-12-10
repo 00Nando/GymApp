@@ -25,4 +25,8 @@
     <color name="surface_white">#FFFFFF</color>
     <color name="divider_soft">#E6E2D8</color>
     <color name="text_on_dark">#FFFFFF</color>
+
+    <color name="black_bg">#111211</color>
+    <color name="green_accent">#C6F432</color>
+    <color name="light_gray_hint">#7A7A75</color>
 </resources>

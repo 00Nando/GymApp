@@ -27,9 +27,14 @@
             android:name=".controller.LoginActivity"
             android:exported="false" />
 
-        <!-- Pantalla principal tipo dashboard (ajusta a .controller.InicioActivity si la pones ahí) -->
+        <!-- Pantalla principal tipo dashboard (después del login) -->
         <activity
-            android:name=".InicioActivity"
+            android:name=".controller.HomeActivity"
+            android:exported="false" />
+
+        <!-- Contenedor de fragments: Rutina y Perfil -->
+        <activity
+            android:name=".MainActivity"
             android:exported="false" />
 
     </application>
